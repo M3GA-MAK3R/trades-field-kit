@@ -160,3 +160,43 @@ class ReferenceBoundaryTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TabletopModuleTests(unittest.TestCase):
+    MODULE = ROOT / "tabletop/charge-is-leaking"
+
+    def test_module_files_exist_and_are_discoverable(self):
+        for name in ("README.md", "mechanics.md", "dm-sheet.md",
+                     "player-field-tech.md", "player-office.md"):
+            self.assertTrue((self.MODULE / name).exists(), name)
+        navigation = (ROOT / "docs/NAVIGATION.md").read_text()
+        self.assertIn("tabletop/charge-is-leaking/README.md", navigation)
+
+    def test_every_sheet_is_marked_fiction_and_links_safety(self):
+        for file in self.MODULE.glob("*.md"):
+            content = file.read_text()
+            with self.subTest(file=file.name):
+                self.assertIn("Fiction", content)
+                self.assertIn("../../docs/SAFETY.md", content)
+
+    def test_core_mechanics_stay_aligned(self):
+        mechanics = (self.MODULE / "mechanics.md").read_text()
+        for required in ("Drifting", "Steady", "Locked", "Observe", "Measure",
+                         "Confirm", "Act", "Verify", "Toolbox talk",
+                         "Charge Clock"):
+            with self.subTest(required=required):
+                self.assertIn(required, mechanics)
+        office = (self.MODULE / "player-office.md").read_text()
+        field = (self.MODULE / "player-field-tech.md").read_text()
+        self.assertIn("SRLT", office)
+        self.assertIn("SRLT", field)
+        self.assertIn("Readback confirmed", office)
+
+    def test_printable_pdf_is_present_and_linked(self):
+        pdf = self.MODULE / "The_Charge_Is_Leaking_Sheets.pdf"
+        self.assertTrue(pdf.exists())
+        self.assertTrue(pdf.read_bytes().startswith(b"%PDF"))
+        self.assertTrue((self.MODULE / "generate_pdf.py").exists())
+        readme = (self.MODULE / "README.md").read_text()
+        self.assertIn("The_Charge_Is_Leaking_Sheets.pdf", readme)
+        self.assertIn("generate_pdf.py", readme)
