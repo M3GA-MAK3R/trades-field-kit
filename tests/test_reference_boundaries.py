@@ -191,3 +191,12 @@ class TabletopModuleTests(unittest.TestCase):
         self.assertIn("SRLT", office)
         self.assertIn("SRLT", field)
         self.assertIn("Readback confirmed", office)
+
+    def test_printable_pdf_is_present_and_linked(self):
+        pdf = self.MODULE / "The_Charge_Is_Leaking_Sheets.pdf"
+        self.assertTrue(pdf.exists())
+        self.assertTrue(pdf.read_bytes().startswith(b"%PDF"))
+        self.assertTrue((self.MODULE / "generate_pdf.py").exists())
+        readme = (self.MODULE / "README.md").read_text()
+        self.assertIn("The_Charge_Is_Leaking_Sheets.pdf", readme)
+        self.assertIn("generate_pdf.py", readme)

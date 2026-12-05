@@ -20,6 +20,7 @@ with the office, act, then verify.
 | [DM sheet](dm-sheet.md) | Game master | World physics, gauge tables, fault chain, DCs, endings |
 | [Field tech template](player-field-tech.md) | Field players | Character sheet, stability tracks, field report card |
 | [Office template](player-office.md) | Office player | Function library, solution cards, comms and logistics |
+| [Printable PDF](The_Charge_Is_Leaking_Sheets.pdf) | Everyone | All five sheets on US Letter, ready to print |
 
 ## Table Setup
 
@@ -29,8 +30,11 @@ with the office, act, then verify.
   all three faults.
 - **Dice:** d20s. Works on its own or alongside any d20 system. Use that
   system's ability modifiers if you like.
-- **Print:** one field template per field player, one office template, and the
-  DM sheet behind the screen.
+- **Print:** use the [printable PDF](The_Charge_Is_Leaking_Sheets.pdf). Print
+  one field template (pages 7–8) per field player, the office template (pages
+  9–10), and the DM sheet (pages 4–6) for behind the screen. After editing any
+  sheet, rebuild the PDF with `python3 tabletop/charge-is-leaking/generate_pdf.py`
+  (requires reportlab; fontTools is optional).
 
 ## Core Idea in One Line
 
