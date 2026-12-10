@@ -18,6 +18,7 @@ aids, not work authorization; keep actual job records in approved private system
 | Run calculations on a computer or terminal | [Calculator guide](../calculators/README.md) |
 | Find a blank service note, summary, or parts list | [Templates](../templates/) |
 | Check technical sources and audit limitations | [Sources](../references/sources.md) and [audit](../references/audit-2026-10-26.md) |
+| Run a trades-themed tabletop one-shot | [The Charge Is Leaking](../tabletop/charge-is-leaking/README.md) |
 | Use the AI reference instructions | [TRADES skill](../skill/trades-field-work/SKILL.md) |
 | Report a reference error or contribute a correction | [Contribution guide](../CONTRIBUTING.md) |
 
@@ -40,6 +41,7 @@ programs, not browser calculators; the calculator guide gives commands.
 ## Folder Map
 
 `docs/` explains concepts and task discussions; `templates/` holds blank aids.
+`tabletop/` holds fiction learning games, not field guidance.
 `calculators/` contains Python tools and their data; `references/` records sources
 and limitations. `tests/` and `.github/workflows/` check selected software/content
 regressions, not whether a technician or job is safe. `skill/` holds AI instructions.
