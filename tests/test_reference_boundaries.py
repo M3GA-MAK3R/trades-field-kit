@@ -142,6 +142,21 @@ class ReferenceBoundaryTests(unittest.TestCase):
             with self.subTest(required=required):
                 self.assertIn(required, content)
 
+    def test_fixer_framework_keeps_steps_and_boundaries(self):
+        content = (ROOT / "docs/field-checklists/fixer-framework.md").read_text()
+        for required in (
+            "## F: Find Out", "## I: Inspect", "## X: X-ray", "## E: Ensure",
+            "## R: Repair / Resolve", "not-to-exceed (NTE)", "megohm",
+            "authorized personnel", "no universal values", "under vacuum",
+            "Root cause", "not proof that a diagnosis is correct",
+        ):
+            with self.subTest(required=required):
+                self.assertIn(required, content)
+        for surface in ("README.md", "docs/NAVIGATION.md", "docs/MOBILE-QUICKSTART.md",
+                        "skill/trades-field-work/SKILL.md", "templates/service-note.md"):
+            with self.subTest(surface=surface):
+                self.assertIn("fixer-framework.md", (ROOT / surface).read_text())
+
     def test_review_worksheet_has_honest_evidence_and_portfolio_boundaries(self):
         content = (ROOT / "templates/first-year-review.md").read_text()
         for required in (
