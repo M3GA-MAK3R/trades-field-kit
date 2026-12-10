@@ -12,6 +12,7 @@ and learning, not to replace professional judgment or required procedures.
 - **Phone access:** [Mobile Quick Start](docs/MOBILE-QUICKSTART.md)
 - **Field reference:** [Umbrella Panels](docs/umbrella-panels.md) and [printable PDF](Handy_Helper_Umbrella_Field_Reference.pdf)
 - **Troubleshooting method:** [FIXER diagnostic framework](docs/field-checklists/fixer-framework.md)
+- **When plans, conditions, or people change:** [De-escalation pivot points](docs/field-checklists/de-escalation-pivots.md)
 - **Task aids:** [Checklists](docs/field-checklists/) and [diagrams](docs/diagrams/)
 - **Calculations:** [CLI calculators and usage](calculators/README.md)
 - **More tools:** [Documentation templates](templates/) and [TRADES skill](skill/trades-field-work/SKILL.md)

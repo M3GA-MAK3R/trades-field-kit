@@ -157,6 +157,20 @@ class ReferenceBoundaryTests(unittest.TestCase):
             with self.subTest(surface=surface):
                 self.assertIn("fixer-framework.md", (ROOT / surface).read_text())
 
+    def test_de_escalation_pivots_keep_safety_limits(self):
+        content = (ROOT / "docs/field-checklists/de-escalation-pivots.md").read_text()
+        for required in (
+            "PAUSE", "stop-work authority", "not up for negotiation",
+            "Stop and Leave Points", "bypassing a safety control",
+            "fixer-framework.md", "Plan changes", "Environment changes",
+            "People change",
+        ):
+            with self.subTest(required=required):
+                self.assertIn(required, content)
+        for surface in ("README.md", "docs/NAVIGATION.md", "docs/MOBILE-QUICKSTART.md"):
+            with self.subTest(surface=surface):
+                self.assertIn("de-escalation-pivots.md", (ROOT / surface).read_text())
+
     def test_review_worksheet_has_honest_evidence_and_portfolio_boundaries(self):
         content = (ROOT / "templates/first-year-review.md").read_text()
         for required in (

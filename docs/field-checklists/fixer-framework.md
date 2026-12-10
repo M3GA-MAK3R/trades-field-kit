@@ -13,7 +13,8 @@ private systems.
 
 Use it alongside the symptom aids: [no-cool](no-cool.md), [no-heat](no-heat.md),
 and [electrical safety](electrical-safety.md). Record results with the
-[service note](../../templates/service-note.md).
+[service note](../../templates/service-note.md). When the plan, conditions, or people
+change mid-job, use the [de-escalation pivot points](de-escalation-pivots.md).
 
 ---
 
