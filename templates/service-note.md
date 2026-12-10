@@ -7,9 +7,20 @@
 - **Equipment:** _______________________________
 - **Model/Serial:** _____________________________
 
+- **NTE limit:** _______________
+
 ## Reason for Call
 _______________________________________________
 _______________________________________________
+
+## Diagnostic Path ([FIXER](../docs/field-checklists/fixer-framework.md))
+| Step | Notes |
+|------|-------|
+| Find out (complaint, history) | |
+| Inspect (visual findings) | |
+| X-ray (tests, instrument, who took them) | |
+| Ensure (rest of system, root cause) | |
+| Resolve (repair, or quote if over NTE) | |
 
 ## Findings
 

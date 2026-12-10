@@ -57,6 +57,26 @@ All contributions must:
 - Label all components and flow direction
 - Include a component reference table below diagrams
 
+## Collaborating from the Field
+
+You do not need to write code to help. Most useful contributions start as one
+tech telling another what worked.
+
+- **Share a method, credit the source.** If a video, mentor, or manual taught
+  you something (like the [FIXER framework](docs/field-checklists/fixer-framework.md)),
+  open a Feature / Reference Request with the idea and where it came from.
+- **Report what was wrong or missing.** A field issue saying "this checklist
+  skipped X" is a real contribution.
+- **Review before you write.** Read open issues and pull requests; a comment
+  from someone who has done the work is worth a lot.
+- **Keep it sanitized.** No customer names, addresses, site photos, or
+  completed job records. Describe the situation, not the job.
+- **Small and steady.** One tip, fix, or review at a time beats a big rewrite.
+
+Met someone on a job or through a video who knows something this kit doesn't?
+Send them the [contribute link](https://github.com/M3GA-MAK3R/trades-field-kit/issues/new/choose)
+and ask for one tip. Credit them in `references/sources.md` if they want it.
+
 ## Code of Conduct
 
 Be respectful. This is a community for trades professionals helping each other. No gatekeeping — we welcome techs at all experience levels.

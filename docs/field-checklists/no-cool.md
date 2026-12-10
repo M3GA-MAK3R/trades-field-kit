@@ -4,6 +4,7 @@ Educational discussion prompts, not a live-testing procedure or official record.
 Read [Safety and Authorization Boundaries](../SAFETY.md) first. Use existing
 authorized operating readings; refer required electrical testing to qualified,
 employer-authorized personnel. Keep completed job details in approved private systems.
+Work through these prompts inside the [FIXER framework](fixer-framework.md).
 
 ### Step 1: Thermostat
 - [ ] Set to COOL, temp below room temp

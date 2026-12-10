@@ -41,8 +41,12 @@ metadata:
 
 1. Ask for model, symptom, scope, refrigerant, existing readings, mode/conditions,
    energy-control state, qualifications, and manual.
-2. Review thermostat/call, power/control status, airflow, outdoor unit, refrigerant,
-   and model-specific findings using authorized readings, not live-testing directions.
+2. Structure troubleshooting with the FIXER framework
+   (`docs/field-checklists/fixer-framework.md`): Find out, Inspect, X-ray, Ensure,
+   Repair/Resolve. Review thermostat/call, power/control status, airflow, outdoor
+   unit, refrigerant, and model-specific findings using authorized readings, not
+   live-testing directions. Do not condemn a major component until the Ensure
+   step rules out upstream causes; route work over the NTE limit to a quote.
 3. Compare readings with the manufacturer method and metering device. Use paired
    pressure/temperature locations and correct PT units/phase. Never diagnose charge
    from pressure patterns alone or supply universal superheat/subcooling targets.
@@ -58,6 +62,7 @@ metadata:
 ## Repository References
 
 - Use `templates/field-preflight.md` for toolbox-talk prompts.
+- Use `docs/field-checklists/fixer-framework.md` as the diagnostic sequence.
 - Use `docs/field-checklists/` for PM, cleaning, no-cool, no-heat, and electrical aids.
 - Use `docs/diagrams/` for concepts, not replacement schematics.
 - Read `calculators/README.md` and `references/sources.md` before calculations.

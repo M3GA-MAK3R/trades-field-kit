@@ -11,6 +11,8 @@ aids, not work authorization; keep actual job records in approved private system
 | Plan a crew discussion or handle an unanswered site contact | [Pre-flight and toolbox-talk aid](../templates/field-preflight.md) |
 | Shadow a mechanic and review first-year learning | [Mechanic shadow/helper checklist](field-checklists/mechanic-shadow-helper.md) |
 | Prepare a first-year review and portfolio story | [First-year review worksheet](../templates/first-year-review.md) |
+| Troubleshoot without misdiagnosing (Find out, Inspect, X-ray, Ensure, Resolve) | [FIXER framework](field-checklists/fixer-framework.md) |
+| Calm a situation when plans, conditions, or people change | [De-escalation pivots](field-checklists/de-escalation-pivots.md) |
 | Find PM, no-cool, no-heat, electrical, or cleaning prompts | [Task checklists](field-checklists/) |
 | Review concepts or print a reference | [Umbrella panels](umbrella-panels.md), [diagrams](diagrams/), or [PDF](../Handy_Helper_Umbrella_Field_Reference.pdf) |
 | Run calculations on a computer or terminal | [Calculator guide](../calculators/README.md) |

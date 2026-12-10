@@ -14,6 +14,12 @@
    - https://www.achrnews.com/
    - Industry news, technical articles, and troubleshooting guides for HVACR professionals.
 
+4a. **FIXER troubleshooting framework**
+   - Five-step diagnostic sequence (Find out, Inspect, X-ray, Ensure, Repair/Resolve)
+     presented by a 16-year HVAC technician in a YouTube training video; adapted in
+     `docs/field-checklists/fixer-framework.md` with this kit's safety boundaries.
+     Not a source for test values or acceptance criteria.
+
 ## Electrical Safety
 
 4. **OSHA — Control of Hazardous Energy (Lockout/Tagout)**
